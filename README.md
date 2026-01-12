@@ -1,0 +1,2 @@
+# yazi-config
+yazi config
